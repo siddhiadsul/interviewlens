@@ -1,0 +1,10 @@
+.env
+venv/
+__pycache__/
+*.mp4
+*.mov
+*.mp3
+*.wav
+*.m4a
+face_landmarker.task
+.streamlit/secrets.toml
